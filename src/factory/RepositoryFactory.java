@@ -24,7 +24,8 @@ public class RepositoryFactory {
                 pass = VariablesEnv.PASS_RODOLFO;
                 break;
             default:
-                throw new IllegalArgumentException("¡El usuario " + usuarioSeleccionado + " no está autorizado!");
+                user = VariablesEnv.USER_LINMAX;
+                pass = VariablesEnv.PASS_LINMAX;
         }
 
         OracleConnection.getInstance(VariablesEnv.URL, user, pass);
